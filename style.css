@@ -1,0 +1,185 @@
+:root{
+    --branco-principal: #FFFFFF;
+    --cinza-secundario: #c0c0c0;
+    --botao-azul: #167BF7;
+    --cor--de--fundo: #00030C;
+    --fonte-principal: 'Inter';
+    --botao-azul-efeito: #3c92fa;
+}
+
+body{
+    background-color: var(--cor--de--fundo);
+    color: var(--branco-principal);
+    font-family: var(var(--fonte-principal));
+    font-size: 16px;
+    font-weight: 400;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.principal{
+   
+    background-image:url("Background.png");
+    background-repeat: no-repeat;
+    background-size: contain; /* “Ajuste o tamanho da imagem de fundo para caber completamente dentro do elemento, sem cortar nada — mas mantendo as proporções da imagem.” */
+   
+}
+
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    align-items: center; /*nop centro da coluna*/
+    text-align: center;
+}
+.container__botao{
+    background-color: var(--botao-azul);
+    border-radius: 5px;
+    padding:1em;
+    color: var(--branco-principal);
+    display: block;
+    text-decoration: none;
+    margin-bottom: 1em;
+    
+}
+
+.container__botao:hover {
+    background-color: var(--botao-azul-efeito);
+    color: var(--cor--de--fundo);
+}
+
+.secundario_b{
+    background-color: transparent;
+    border: 2px solid var(--branco-principal);
+    color: var(--branco-principal);
+    text-decoration: none;
+    display: block;
+    padding:1em;
+    margin-bottom: 1em;
+    border-radius: 5px;
+}
+
+
+
+
+.container_aviso{
+    font-size: 12px;
+    color: var(--cinza-secundario);
+}
+
+.container_titulo{
+    font-size: 20px;
+    font-weight: 200;
+}
+
+.container_img{
+    margin: 1em 0 2em 0;
+}
+
+.container_caixa{
+    margin: 6em 6em;
+}
+
+.secundario{
+    height: 100vh;
+    display:grid;
+    grid-template-columns: 50% 50%;
+    align-items: center; /*nop centro da coluna*/
+    text-align: center;
+    margin: 0 10em;
+    
+  
+}
+
+.descricao_titulo{
+    font-weight: 700;
+    font-size: 48px;
+    color: var(--branco-principal);
+    margin-bottom: 0.1em;
+
+
+}
+
+.descricao_texto{
+    color:var(--cinza-secundario);
+    font-size: 16px;
+}
+.secundario_img{
+    width: 80%;  
+    justify-self: center; /* centraliza horizontalmente dentro da célula */
+    align-self: center;   
+}
+
+.secundario_botao{
+    display: inline-block;
+    margin-top: 1em;
+    margin-left: 0;       /* força a borda esquerda */
+    margin-right: auto;
+}
+
+.container_descricao{
+    padding: 2em;
+    text-align: left;
+}
+
+.dispositivos_lista{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    list-style-type: none;
+    margin: 5em 0;
+    text-align: center;
+}
+
+.dispositivos_titulo{
+    text-align: center;
+    font-size: 48px;
+    color: var(--branco-principal);
+    
+}
+
+.lista__item{
+    font-size: 32px;
+    color: var(--branco-principal);
+}
+.rodape{
+    text-align: center;
+    color: var(--branco-principal);
+    margin: 5em 3em;
+}
+.rodape__lista{
+    display: flex;
+    flex-direction: row;
+    margin: 3em 0;
+    justify-content: center;
+    gap: 2em; 
+    list-style: none; 
+    
+}
+
+.lista__link a {
+    color: var(--cinza-secundario);
+    text-decoration: none;
+    /* margin-left: 1em; */
+    
+}
+
+.rodape__texto{
+    margin: 1em 0;
+    color: var(--cinza-secundario);
+    font-size: 14px;
+}
+
+.lista__link a:hover {
+    color: var(--botao-azul);
+}
+
+.lista__link a:active {
+    color: purple;
+}
+
+
+
